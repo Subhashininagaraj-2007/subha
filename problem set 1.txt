@@ -1,8 +1,4 @@
  Write a program that takes an integer, then a string, then a char from the user and prints them in the screen
-
-
-
-
 import java.io.*;
 import java.util.Scanner;
 
@@ -19,7 +15,7 @@ System.out.println(c);
 }
 }
 
-Input:  2 Name y
+Input: Â 2 Name y
 
 Output:
 2
@@ -27,34 +23,8 @@ Name
 y
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 Write a program to check whether a triangle can be formed with the given values for the angles.
              
-
-
-
 import java.io.*;
 import java.util.Scanner;
 class triangle
@@ -80,13 +50,13 @@ else
 
 Input: 45 45 45
 
-Output: 
+Output:Â 
 Triangle cannot be formed
 Given mark of student, Print the Grade
 Grade A if mark is greater than or equal to 90
-Grade B if mark is greater than or equal to 80
-Grade C if mark if greater than or equal to 60
-Grade D if mark if greaer than or equal to 35
+Grade B if mark is greater thanÂ or equal toÂ 80
+Grade C if mark if greater thanÂ or equal toÂ 60
+Grade D if mark if greaer thanÂ or equal toÂ 35
 Fail if mark is lesser than 35
 
 import java.io.*;
@@ -123,35 +93,6 @@ Input: 95
 
 Output:
 Grade A
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 Write a program using switch case which takes a value and prints the respective Size.
@@ -193,7 +134,7 @@ switch(size)
 
 Input: 29
 
-Output: 
+Output:Â 
 Small
 
 
